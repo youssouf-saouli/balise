@@ -1,0 +1,91 @@
+{
+ "split": "dev",
+ "sizes": {
+  "jobs": 72,
+  "courses": 24
+ },
+ "methods": {
+  "TF-IDF cosine": {
+   "jobs": {
+    "hit5": 1,
+    "mrr10": 0.914,
+    "ndcg10": 0.784,
+    "recall10": 0.806
+   },
+   "courses": {
+    "hit5": 0.458,
+    "mrr10": 0.36,
+    "ndcg10": 0.346,
+    "recall10": 0.447
+   }
+  },
+  "BM25F without the everyday-word lexicon": {
+   "jobs": {
+    "hit5": 0.75,
+    "mrr10": 0.645,
+    "ndcg10": 0.515,
+    "recall10": 0.542
+   },
+   "courses": {
+    "hit5": 0.792,
+    "mrr10": 0.682,
+    "ndcg10": 0.691,
+    "recall10": 0.746
+   }
+  },
+  "BM25F": {
+   "jobs": {
+    "hit5": 1,
+    "mrr10": 0.941,
+    "ndcg10": 0.802,
+    "recall10": 0.803
+   },
+   "courses": {
+    "hit5": 0.917,
+    "mrr10": 0.807,
+    "ndcg10": 0.831,
+    "recall10": 0.903
+   }
+  },
+  "LSA (150 dimensions)": {
+   "jobs": {
+    "hit5": 0.972,
+    "mrr10": 0.907,
+    "ndcg10": 0.808,
+    "recall10": 0.839
+   },
+   "courses": {
+    "hit5": 0.792,
+    "mrr10": 0.686,
+    "ndcg10": 0.662,
+    "recall10": 0.822
+   }
+  },
+  "BM25F + LSA (rank fusion)": {
+   "jobs": {
+    "hit5": 0.986,
+    "mrr10": 0.921,
+    "ndcg10": 0.813,
+    "recall10": 0.823
+   },
+   "courses": {
+    "hit5": 0.917,
+    "mrr10": 0.846,
+    "ndcg10": 0.796,
+    "recall10": 0.864
+   }
+  }
+ },
+ "states": {
+  "offTopic": {
+   "match": 4,
+   "loose": 7,
+   "none": 14
+  },
+  "onTopic": {
+   "match": 94,
+   "loose": 2,
+   "none": 0
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+  "buildCommand": "",
+  "outputDirectory": "web",
+  "cleanUrls": true,
+  "functions": { "api/ask.js": { "includeFiles": "web/data/{jobs,courses}.json", "maxDuration": 20 } },
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "Content-Security-Policy", "value": "default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'" },
+        { "key": "Referrer-Policy", "value": "no-referrer" },
+        { "key": "X-Content-Type-Options", "value": "nosniff" }
+      ]
+    }
+  ]
+}

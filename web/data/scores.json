@@ -1,0 +1,91 @@
+{
+ "split": "check",
+ "sizes": {
+  "jobs": 20,
+  "courses": 5
+ },
+ "methods": {
+  "TF-IDF cosine": {
+   "jobs": {
+    "hit5": 0.55,
+    "mrr10": 0.457,
+    "ndcg10": 0.396,
+    "recall10": 0.453
+   },
+   "courses": {
+    "hit5": 0.4,
+    "mrr10": 0.3,
+    "ndcg10": 0.202,
+    "recall10": 0.26
+   }
+  },
+  "BM25F without the everyday-word lexicon": {
+   "jobs": {
+    "hit5": 0.6,
+    "mrr10": 0.542,
+    "ndcg10": 0.414,
+    "recall10": 0.441
+   },
+   "courses": {
+    "hit5": 0.6,
+    "mrr10": 0.429,
+    "ndcg10": 0.421,
+    "recall10": 0.62
+   }
+  },
+  "BM25F": {
+   "jobs": {
+    "hit5": 0.65,
+    "mrr10": 0.6,
+    "ndcg10": 0.454,
+    "recall10": 0.453
+   },
+   "courses": {
+    "hit5": 0.8,
+    "mrr10": 0.629,
+    "ndcg10": 0.719,
+    "recall10": 1
+   }
+  },
+  "LSA (150 dimensions)": {
+   "jobs": {
+    "hit5": 0.7,
+    "mrr10": 0.548,
+    "ndcg10": 0.51,
+    "recall10": 0.642
+   },
+   "courses": {
+    "hit5": 0.8,
+    "mrr10": 0.55,
+    "ndcg10": 0.612,
+    "recall10": 0.8
+   }
+  },
+  "BM25F + LSA (rank fusion)": {
+   "jobs": {
+    "hit5": 0.65,
+    "mrr10": 0.633,
+    "ndcg10": 0.506,
+    "recall10": 0.528
+   },
+   "courses": {
+    "hit5": 0.8,
+    "mrr10": 0.579,
+    "ndcg10": 0.679,
+    "recall10": 1
+   }
+  }
+ },
+ "states": {
+  "offTopic": {
+   "match": 2,
+   "loose": 2,
+   "none": 6
+  },
+  "onTopic": {
+   "match": 15,
+   "loose": 6,
+   "none": 4
+  }
+ }
+}

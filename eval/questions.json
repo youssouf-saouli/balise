@@ -1,0 +1,1904 @@
+{
+ "note": "dev = used to tune. test = written after the ranking was frozen; its first run (results-test-first-run.json) showed that the 'nothing found' rule refused 8 real questions out of 45, so that rule was replaced and the English lexicon widened. check = written after that change, run once. Labels were set by reading the ONISEP titles, not by a guidance counsellor. A relevant job that is not listed counts as a miss, so scores are cautious.",
+ "jobs": [
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "je veux soigner les animaux",
+   "jobs": [
+    171,
+    905,
+    323,
+    7948
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "travailler avec des enfants en crèche",
+   "jobs": [
+    415,
+    668,
+    163,
+    479
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "créer des jeux vidéo",
+   "jobs": [
+    885,
+    823,
+    778,
+    252,
+    743,
+    621
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "j'adore la pâtisserie et le chocolat",
+   "jobs": [
+    152,
+    88,
+    7993,
+    377
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "défendre les gens au tribunal",
+   "jobs": [
+    33,
+    1264,
+    472,
+    769
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "réparer des voitures",
+   "jobs": [
+    664,
+    68,
+    404,
+    297,
+    886
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "les étoiles et l'espace",
+   "jobs": [
+    24,
+    7835,
+    231
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "piloter un avion",
+   "jobs": [
+    400,
+    8282,
+    8284,
+    8311
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "construire des maisons en bois",
+   "jobs": [
+    9,
+    439
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "écrire des articles",
+   "jobs": [
+    45,
+    385,
+    253,
+    46,
+    901,
+    334
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "métier de kiné",
+   "jobs": [
+    29,
+    375
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "aider les personnes âgées ou handicapées au quotidien",
+   "jobs": [
+    782,
+    189,
+    561,
+    8190,
+    7829,
+    530,
+    280
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "pirater des systèmes pour les protéger",
+   "jobs": [
+    133,
+    459,
+    8262,
+    8263,
+    8261
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "tenir les comptes d'une entreprise",
+   "jobs": [
+    11,
+    195,
+    149,
+    7772,
+    410
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "dessiner des vêtements",
+   "jobs": [
+    25,
+    97,
+    8076,
+    8088,
+    552
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "travailler en forêt",
+   "jobs": [
+    156,
+    290,
+    50,
+    705,
+    741,
+    793,
+    900,
+    71
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "organiser des concerts et des festivals",
+   "jobs": [
+    473,
+    469,
+    452,
+    193,
+    833,
+    580
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "intelligence artificielle et données",
+   "jobs": [
+    8232,
+    512,
+    7930,
+    848,
+    613
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "éteindre les incendies",
+   "jobs": [
+    572,
+    1266,
+    8311
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "fouiller des ruines antiques",
+   "jobs": [
+    166
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "accoucher les mamans",
+   "jobs": [
+    787,
+    845
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "travailler dans un hôtel",
+   "jobs": [
+    3,
+    2,
+    40,
+    534,
+    513,
+    654,
+    285
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "conduire des trains",
+   "jobs": [
+    154,
+    444
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "parler plusieurs langues et traduire",
+   "jobs": [
+    768,
+    354,
+    114,
+    8090,
+    7744
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "en",
+   "q": "I want to work with horses",
+   "jobs": [
+    155,
+    471,
+    19,
+    345,
+    785,
+    682,
+    8185
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "en",
+   "q": "fashion designer",
+   "jobs": [
+    25,
+    97,
+    8088,
+    552,
+    8076
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "en",
+   "q": "fix computers",
+   "jobs": [
+    554,
+    15,
+    799,
+    84
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "en",
+   "q": "help sick people in hospital",
+   "jobs": [
+    38,
+    561,
+    635,
+    869,
+    419,
+    7820
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "en",
+   "q": "teach in primary school",
+   "jobs": [
+    557,
+    766
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "en",
+   "q": "cooking in a restaurant",
+   "jobs": [
+    420,
+    7991,
+    7992,
+    7993
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "étudier les volcans et les tremblements de terre",
+   "jobs": [
+    703,
+    773,
+    570,
+    8074
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "faire du pain",
+   "jobs": [
+    17
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "couper les cheveux",
+   "jobs": [
+    39
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "enquêter sur des crimes",
+   "jobs": [
+    191,
+    8302,
+    598,
+    892,
+    786,
+    8292,
+    8036,
+    817,
+    336,
+    8288
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "protéger les océans et les poissons",
+   "jobs": [
+    413,
+    232,
+    620,
+    610,
+    944,
+    589,
+    71
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "coder des applications mobiles",
+   "jobs": [
+    12,
+    490,
+    707,
+    718,
+    789
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "s'occuper des dents",
+   "jobs": [
+    870,
+    330,
+    411,
+    962
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "je suis fort en maths",
+   "jobs": [
+    861,
+    931,
+    461,
+    85,
+    720,
+    627,
+    126,
+    512,
+    468
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "métiers du cinéma",
+   "jobs": [
+    476,
+    178,
+    262,
+    755,
+    656,
+    194,
+    421,
+    754,
+    833,
+    146,
+    8209,
+    609,
+    315,
+    746,
+    7984
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "vendre des appartements",
+   "jobs": [
+    270,
+    482,
+    749,
+    396
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "fabriquer des bijoux",
+   "jobs": [
+    681,
+    8208,
+    1178,
+    8223,
+    8222,
+    8224,
+    1106,
+    1176
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "écouter les gens qui vont mal dans leur tête",
+   "jobs": [
+    871,
+    731,
+    279,
+    361
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "installer l'électricité dans les maisons",
+   "jobs": [
+    56,
+    795,
+    286
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "cultiver des légumes bio",
+   "jobs": [
+    200,
+    76,
+    547,
+    903
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "entraîner une équipe de foot",
+   "jobs": [
+    481,
+    651,
+    531,
+    783,
+    522
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "lutter contre le réchauffement climatique",
+   "jobs": [
+    632,
+    223,
+    774,
+    433,
+    442,
+    893,
+    8119,
+    894,
+    7962,
+    303
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "conduire des camions",
+   "jobs": [
+    679,
+    210,
+    7998
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "devenir prof de lycée",
+   "jobs": [
+    51,
+    431,
+    85,
+    423,
+    43
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "faire des piqûres et des pansements",
+   "jobs": [
+    38,
+    8198,
+    343,
+    8199
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "dessiner des plans de bâtiments",
+   "jobs": [
+    161,
+    455,
+    648,
+    8071,
+    7931,
+    902
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "travailler à la télé",
+   "jobs": [
+    582,
+    253,
+    262,
+    677,
+    506,
+    656
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "recruter du personnel",
+   "jobs": [
+    756,
+    8006,
+    209,
+    697,
+    798,
+    898
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "les abeilles et le miel",
+   "jobs": [
+    70
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "restaurer des tableaux anciens",
+   "jobs": [
+    52,
+    692
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "militaire sur un bateau",
+   "jobs": [
+    889,
+    565,
+    427,
+    8275,
+    8295,
+    8294
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "fabriquer et tester des médicaments",
+   "jobs": [
+    412,
+    868,
+    36,
+    80,
+    300,
+    844,
+    170,
+    7858
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "faire de la publicité sur les réseaux sociaux",
+   "jobs": [
+    93,
+    802,
+    8,
+    316,
+    7836,
+    650
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "plomberie et chauffage",
+   "jobs": [
+    266,
+    264,
+    83,
+    61,
+    873,
+    107
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "robots industriels",
+   "jobs": [
+    813,
+    759,
+    326,
+    948,
+    866,
+    57
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "être fleuriste",
+   "jobs": [
+    18,
+    7940
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "aider des jeunes en difficulté",
+   "jobs": [
+    311,
+    190,
+    924,
+    472,
+    65,
+    342,
+    132,
+    8079,
+    64
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "organiser des voyages",
+   "jobs": [
+    604,
+    753,
+    811,
+    41,
+    803,
+    451
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "en",
+   "q": "become a vet",
+   "jobs": [
+    171,
+    323,
+    7948
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "en",
+   "q": "I like drawing comics",
+   "jobs": [
+    693,
+    780
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "en",
+   "q": "build bridges and roads",
+   "jobs": [
+    904,
+    162,
+    182,
+    947,
+    26,
+    7968,
+    49
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "en",
+   "q": "study the weather",
+   "jobs": [
+    164,
+    223,
+    7934
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "en",
+   "q": "firefighter",
+   "jobs": [
+    572,
+    1266
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "en",
+   "q": "make music and record songs",
+   "jobs": [
+    6,
+    584,
+    585,
+    7,
+    315,
+    601
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "en",
+   "q": "work in a bank",
+   "jobs": [
+    671,
+    544,
+    271,
+    222,
+    661,
+    397
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "en",
+   "q": "protect wild animals and nature",
+   "jobs": [
+    71,
+    77,
+    610,
+    944,
+    48
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "en",
+   "q": "become a lawyer",
+   "jobs": [
+    33,
+    1264,
+    82,
+    1190,
+    1192,
+    1189
+   ]
+  },
+  {
+   "split": "dev",
+   "lang": "en",
+   "q": "physiotherapist",
+   "jobs": [
+    29,
+    375
+   ]
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "m'occuper de tortues et de requins dans un aquarium",
+   "jobs": [
+    905,
+    48,
+    232,
+    90
+   ]
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "poser du carrelage",
+   "jobs": [
+    435,
+    658
+   ]
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "monter des films et des vidéos",
+   "jobs": [
+    656,
+    7984
+   ]
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "surveiller les prisonniers",
+   "jobs": [
+    926,
+    8217,
+    807,
+    8251
+   ]
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "apprendre à lire aux petits",
+   "jobs": [
+    557,
+    766
+   ]
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "faire voler des drones",
+   "jobs": [
+    8228,
+    8283
+   ]
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "trouver des fuites d'eau et réparer les canalisations",
+   "jobs": [
+    266,
+    49,
+    509,
+    321
+   ]
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "rassurer quelqu'un au téléphone en cas d'urgence",
+   "jobs": [
+    8183,
+    7900,
+    847
+   ]
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "être sur scène et jouer des rôles",
+   "jobs": [
+    146,
+    779,
+    914
+   ]
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "créer des parfums",
+   "jobs": [
+    440,
+    79
+   ]
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "goûter et conseiller du vin",
+   "jobs": [
+    4,
+    159,
+    631
+   ]
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "m'occuper d'une bibliothèque",
+   "jobs": [
+    136,
+    44,
+    8176,
+    639
+   ]
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "rééduquer les personnes qui ont du mal à parler",
+   "jobs": [
+    765
+   ]
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "examiner les yeux",
+   "jobs": [
+    877,
+    281,
+    419
+   ]
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "dessiner des cartes géographiques",
+   "jobs": [
+    31,
+    408,
+    192,
+    8255
+   ]
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "éoliennes et panneaux solaires",
+   "jobs": [
+    302,
+    383,
+    894,
+    391,
+    893,
+    303
+   ]
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "réparer des vélos et des motos",
+   "jobs": [
+    22
+   ]
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "trier et recycler les déchets",
+   "jobs": [
+    7818,
+    7837,
+    294,
+    927,
+    906,
+    726,
+    485,
+    7998
+   ]
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "organiser des mariages",
+   "jobs": [
+    473,
+    121
+   ]
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "accueillir les clients et répondre au téléphone",
+   "jobs": [
+    285,
+    3,
+    762,
+    670
+   ]
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "tailler les arbres",
+   "jobs": [
+    900,
+    793,
+    120
+   ]
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "passer les douanes et arrêter les trafiquants",
+   "jobs": [
+    173,
+    59,
+    47,
+    8303,
+    8307
+   ]
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "représenter la France à l'étranger",
+   "jobs": [
+    7927,
+    8090,
+    301
+   ]
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "soudure et métal",
+   "jobs": [
+    899,
+    576,
+    148,
+    296,
+    781,
+    8227
+   ]
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "préparer le corps des morts pour les familles",
+   "jobs": [
+    247,
+    7765
+   ]
+  },
+  {
+   "split": "test",
+   "lang": "en",
+   "q": "look after babies",
+   "jobs": [
+    415,
+    163,
+    479,
+    668
+   ]
+  },
+  {
+   "split": "test",
+   "lang": "en",
+   "q": "take photos for magazines",
+   "jobs": [
+    883,
+    586,
+    583
+   ]
+  },
+  {
+   "split": "test",
+   "lang": "en",
+   "q": "study old objects and ancient civilisations",
+   "jobs": [
+    166,
+    692,
+    414
+   ]
+  },
+  {
+   "split": "test",
+   "lang": "en",
+   "q": "make clothes and sew",
+   "jobs": [
+    291,
+    7768,
+    97,
+    552,
+    25,
+    446
+   ]
+  },
+  {
+   "split": "test",
+   "lang": "en",
+   "q": "drive a taxi or a bus",
+   "jobs": [
+    662,
+    907
+   ]
+  },
+  {
+   "split": "test",
+   "lang": "en",
+   "q": "grow grapes and make wine",
+   "jobs": [
+    174,
+    159,
+    21
+   ]
+  },
+  {
+   "split": "test",
+   "lang": "en",
+   "q": "run a hotel",
+   "jobs": [
+    2,
+    40
+   ]
+  },
+  {
+   "split": "test",
+   "lang": "en",
+   "q": "help people find a job",
+   "jobs": [
+    342,
+    8197,
+    8191,
+    8006
+   ]
+  },
+  {
+   "split": "check",
+   "lang": "en",
+   "q": "repair phones and tablets",
+   "jobs": [
+    554,
+    15,
+    594,
+    881
+   ]
+  },
+  {
+   "split": "check",
+   "lang": "en",
+   "q": "look after a football pitch or a park",
+   "jobs": [
+    158,
+    120,
+    197,
+    8117
+   ]
+  },
+  {
+   "split": "check",
+   "lang": "en",
+   "q": "write the story of a film",
+   "jobs": [
+    754
+   ]
+  },
+  {
+   "split": "check",
+   "lang": "en",
+   "q": "design furniture",
+   "jobs": [
+    568,
+    289,
+    258,
+    257,
+    439
+   ]
+  },
+  {
+   "split": "check",
+   "lang": "en",
+   "q": "drive a big lorry",
+   "jobs": [
+    679
+   ]
+  },
+  {
+   "split": "check",
+   "lang": "en",
+   "q": "defend people's rights at work",
+   "jobs": [
+    8101,
+    92
+   ]
+  },
+  {
+   "split": "check",
+   "lang": "en",
+   "q": "work on satellites",
+   "jobs": [
+    231,
+    7835,
+    24
+   ]
+  },
+  {
+   "split": "check",
+   "lang": "en",
+   "q": "massage people",
+   "jobs": [
+    29,
+    497,
+    448,
+    7767,
+    375
+   ]
+  },
+  {
+   "split": "check",
+   "lang": "en",
+   "q": "calm down dogs and train them",
+   "jobs": [
+    964,
+    8184,
+    7817,
+    7812
+   ]
+  },
+  {
+   "split": "check",
+   "lang": "en",
+   "q": "help blind people",
+   "jobs": [
+    7817,
+    8187,
+    8196,
+    327
+   ]
+  },
+  {
+   "split": "check",
+   "lang": "en",
+   "q": "be a tour guide in a castle",
+   "jobs": [
+    941,
+    445
+   ]
+  },
+  {
+   "split": "check",
+   "lang": "en",
+   "q": "invent new recipes for food companies",
+   "jobs": [
+    882,
+    79,
+    113,
+    548
+   ]
+  },
+  {
+   "split": "check",
+   "lang": "fr",
+   "q": "fabriquer des lunettes",
+   "jobs": [
+    281,
+    744,
+    32
+   ]
+  },
+  {
+   "split": "check",
+   "lang": "fr",
+   "q": "m'occuper des serveurs et du réseau informatique",
+   "jobs": [
+    665,
+    13,
+    551,
+    470
+   ]
+  },
+  {
+   "split": "check",
+   "lang": "fr",
+   "q": "vendre des fringues",
+   "jobs": [
+    860,
+    8066
+   ]
+  },
+  {
+   "split": "check",
+   "lang": "fr",
+   "q": "conduire une grue",
+   "jobs": [
+    698
+   ]
+  },
+  {
+   "split": "check",
+   "lang": "fr",
+   "q": "faire des sondages et des statistiques",
+   "jobs": [
+    461,
+    540,
+    657,
+    126,
+    468
+   ]
+  },
+  {
+   "split": "check",
+   "lang": "fr",
+   "q": "sauver des gens en montagne",
+   "jobs": [
+    111,
+    832,
+    784,
+    918
+   ]
+  },
+  {
+   "split": "check",
+   "lang": "fr",
+   "q": "décorer l'intérieur des maisons",
+   "jobs": [
+    257,
+    258
+   ]
+  },
+  {
+   "split": "check",
+   "lang": "fr",
+   "q": "annoncer les infos à la radio",
+   "jobs": [
+    582,
+    253,
+    45
+   ]
+  }
+ ],
+ "courses": [
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "BTS électrotechnique",
+   "match": "^BTS électrotechnique"
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "CAP pâtissier",
+   "match": "^CAP pâtissier"
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "licence de psychologie",
+   "match": "^licence mention psychologie"
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "BUT informatique",
+   "match": "^BUT informatique"
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "formation pour devenir infirmier",
+   "match": "diplôme d'État d'infirmier$"
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "bac pro cuisine",
+   "match": "^bac pro .*cuisine"
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "master de droit des affaires",
+   "match": "^master mention droit des affaires"
+  },
+  {
+   "split": "dev",
+   "lang": "en",
+   "q": "bachelor degree in biology",
+   "match": "^licence mention sciences de la vie"
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "BTS audiovisuel",
+   "match": "^BTS métiers de l'audiovisuel"
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "CAP coiffure",
+   "match": "^CAP métiers de la coiffure"
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "licence de maths",
+   "match": "^licence mention mathématiques"
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "BUT techniques de commercialisation",
+   "match": "^BUT techniques de commercialisation"
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "bac pro mécanique auto",
+   "match": "^bac pro maintenance des véhicules"
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "master en intelligence artificielle",
+   "match": "^master.*intelligence artificielle"
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "diplôme pour devenir aide-soignant",
+   "match": "aide-soignant"
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "BTS tourisme",
+   "match": "^BTS tourisme"
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "CAP petite enfance",
+   "match": "^CAP accompagnant éducatif petite enfance"
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "licence histoire de l'art",
+   "match": "^licence mention histoire de l'art"
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "bts compta",
+   "match": "^BTS comptabilité et gestion"
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "BUT génie civil",
+   "match": "^BUT génie civil"
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "école d'architecte",
+   "match": "^diplôme.*(études en architecture|d'architecte)"
+  },
+  {
+   "split": "dev",
+   "lang": "en",
+   "q": "law degree",
+   "match": "^licence mention droit"
+  },
+  {
+   "split": "dev",
+   "lang": "en",
+   "q": "vocational diploma in hairdressing",
+   "match": "(CAP métiers de la coiffure|bac pro métiers de la coiffure|BP coiffure)"
+  },
+  {
+   "split": "dev",
+   "lang": "en",
+   "q": "master's degree in economics",
+   "match": "^master mention.*(économie|sciences économiques)"
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "CAP menuiserie",
+   "match": "^CAP menuisier"
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "BTS commerce international",
+   "match": "^BTS commerce international"
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "licence d'histoire",
+   "match": "^licence mention histoire(?! de l'art)"
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "BUT gestion des entreprises",
+   "match": "^BUT gestion des entreprises et des administrations"
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "bac pro mode et couture",
+   "match": "^bac pro .*(couture|vêtement)"
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "master de psychologie du travail",
+   "match": "^master mention psychologie sociale, du travail"
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "CAP plombier",
+   "match": "^CAP .*(sanitaire|thermique)"
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "licence informatique",
+   "match": "^licence mention informatique"
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "diplôme de sage-femme",
+   "match": "sage-femme|maïeuti"
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "BTS diététique",
+   "match": "diététique"
+  },
+  {
+   "split": "test",
+   "lang": "en",
+   "q": "degree in chemistry",
+   "match": "^licence mention .*chimie"
+  },
+  {
+   "split": "test",
+   "lang": "en",
+   "q": "degree in music",
+   "match": "^licence mention (musicologie|.*musique)"
+  },
+  {
+   "split": "check",
+   "lang": "fr",
+   "q": "BTS métiers de l'esthétique",
+   "match": "^BTS métiers de l'esthétique"
+  },
+  {
+   "split": "check",
+   "lang": "fr",
+   "q": "licence de géographie",
+   "match": "^licence mention géographie"
+  },
+  {
+   "split": "check",
+   "lang": "fr",
+   "q": "bac pro électricien",
+   "match": "^bac pro métiers de l'électricité"
+  },
+  {
+   "split": "check",
+   "lang": "en",
+   "q": "master in cybersecurity",
+   "match": "(cybersécurité|sécurité informatique)"
+  },
+  {
+   "split": "check",
+   "lang": "en",
+   "q": "nursing diploma",
+   "match": "diplôme d'État d'infirmier$"
+  }
+ ],
+ "none": [
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "recette de crêpes facile"
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "résultat du match PSG Marseille"
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "météo demain à Lyon"
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "qui a gagné la guerre de cent ans"
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "azerty qsdf wxcv"
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "prix d'un iPhone d'occasion"
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "paroles de chanson rap"
+  },
+  {
+   "split": "dev",
+   "lang": "en",
+   "q": "how tall is the Eiffel Tower"
+  },
+  {
+   "split": "dev",
+   "lang": "en",
+   "q": "cheap flights to Tokyo"
+  },
+  {
+   "split": "dev",
+   "lang": "en",
+   "q": "asdfgh"
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "horaires du bus 42"
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "télécharger un film gratuit"
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "blague de toto"
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "combien font 12 fois 8"
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "capitale de la Mongolie"
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "comment perdre du poids vite"
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "date des vacances de Noël"
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "xkcd zzzz blorp"
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "code promo baskets"
+  },
+  {
+   "split": "dev",
+   "lang": "fr",
+   "q": "dernier épisode de One Piece"
+  },
+  {
+   "split": "dev",
+   "lang": "en",
+   "q": "best pizza near me"
+  },
+  {
+   "split": "dev",
+   "lang": "en",
+   "q": "who is the president of Brazil"
+  },
+  {
+   "split": "dev",
+   "lang": "en",
+   "q": "lottery numbers tonight"
+  },
+  {
+   "split": "dev",
+   "lang": "en",
+   "q": "translate hello in Japanese"
+  },
+  {
+   "split": "dev",
+   "lang": "en",
+   "q": "qwerty uiop"
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "comment réparer mon écran cassé moi-même"
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "horoscope balance"
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "score du match de tennis hier"
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "quel temps fera-t-il samedi"
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "acheter une trottinette pas chère"
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "résumé de Harry Potter"
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "qui est le roi d'Angleterre"
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "combien de jours avant Noël"
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "azoeirj sdlkfj"
+  },
+  {
+   "split": "test",
+   "lang": "fr",
+   "q": "exercice de conjugaison passé simple"
+  },
+  {
+   "split": "test",
+   "lang": "en",
+   "q": "how to tie a tie"
+  },
+  {
+   "split": "test",
+   "lang": "en",
+   "q": "best phone 2026"
+  },
+  {
+   "split": "test",
+   "lang": "en",
+   "q": "song lyrics"
+  },
+  {
+   "split": "test",
+   "lang": "en",
+   "q": "when is easter"
+  },
+  {
+   "split": "test",
+   "lang": "en",
+   "q": "zxcvb nm"
+  },
+  {
+   "split": "check",
+   "lang": "fr",
+   "q": "avis sur un aspirateur robot"
+  },
+  {
+   "split": "check",
+   "lang": "fr",
+   "q": "plus haute montagne du monde"
+  },
+  {
+   "split": "check",
+   "lang": "fr",
+   "q": "mot de passe oublié"
+  },
+  {
+   "split": "check",
+   "lang": "fr",
+   "q": "numéro de Lola"
+  },
+  {
+   "split": "check",
+   "lang": "en",
+   "q": "how old is Taylor Swift"
+  },
+  {
+   "split": "check",
+   "lang": "en",
+   "q": "convert miles to km"
+  },
+  {
+   "split": "check",
+   "lang": "en",
+   "q": "best series to watch"
+  },
+  {
+   "split": "check",
+   "lang": "en",
+   "q": "tell me a joke"
+  },
+  {
+   "split": "check",
+   "lang": "en",
+   "q": "what time is it in Sydney"
+  },
+  {
+   "split": "check",
+   "lang": "fr",
+   "q": "bonjour ça va"
+  }
+ ]
+}

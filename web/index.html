@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Balise : métiers et formations</title>
+<meta name="description" content="Trouve des métiers et des formations à partir de ce que tu aimes, de ton niveau et de tes contraintes. Données publiques de l'Onisep, avec les sources.">
+<meta name="author" content="Youssouf SAOULI">
+<meta name="theme-color" content="#FBE9E4">
+<link rel="icon" type="image/png" sizes="32x32" href="brand/favicon-32.png">
+<link rel="icon" href="brand/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="brand/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Balise">
+<meta property="og:title" content="Balise : métiers et formations">
+<meta property="og:description" content="Trouve des métiers et des formations à partir de ce que tu aimes, de ton niveau et de tes contraintes.">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_GB">
+<link rel="canonical" href="https://youssouf-saouli.github.io/balise/">
+<meta property="og:url" content="https://youssouf-saouli.github.io/balise/">
+<meta property="og:image" content="https://youssouf-saouli.github.io/balise/brand/og-fr.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Balise","url":"https://youssouf-saouli.github.io/balise/","applicationCategory":"EducationalApplication","operatingSystem":"Web","inLanguage":["fr","en"],"isAccessibleForFree":true,"author":{"@type":"Person","name":"Youssouf SAOULI","url":"https://github.com/youssouf-saouli"}}</script>
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/overpass-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Aller au contenu</a>
+<header class="top">
+  <a class="brand" href="./"><img src="brand/logo-light-small.svg" alt="Balise" width="150" height="44"></a>
+  <nav aria-label="Navigation"><a href="method.html" data-i18n="nav.method">Méthode et sources</a></nav>
+  <div class="langs" role="group" aria-label="Langue / Language">
+    <button type="button" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+    <button type="button" data-lang="fr" aria-pressed="true" aria-label="Français">FR</button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="trailhead">
+    <form id="ask" autocomplete="off" novalidate>
+      <h1 data-i18n="home.title">Où mène ce que tu aimes ?</h1>
+      <p class="lead" data-i18n="home.lead"></p>
+
+      <label class="q-label" for="q" data-i18n="ask.label">Ce que tu aimes, un métier ou une formation</label>
+      <div class="q-row">
+        <input id="q" type="text" maxlength="200" spellcheck="true" aria-describedby="q-note q-warn" data-i18n-attr="placeholder:ask.placeholder">
+        <button class="go" type="submit" data-i18n="ask.go">Voir les pistes</button>
+      </div>
+      <p id="q-note" class="note" data-i18n="ask.privacy"></p>
+      <p id="q-warn" class="warn" role="alert" hidden></p>
+
+      <fieldset class="likes">
+        <legend data-i18n="ask.likes"></legend>
+        <div id="likes"></div>
+        <button type="button" id="more-likes" class="text-btn" aria-expanded="false" aria-controls="likes"></button>
+      </fieldset>
+
+      <div class="limits">
+        <label><span data-i18n="ask.level"></span><select id="level"></select></label>
+        <label><span data-i18n="ask.region"></span><select id="region"></select></label>
+        <label><span data-i18n="ask.years"></span><select id="years"></select></label>
+        <label class="check"><input type="checkbox" id="public"><span data-i18n="ask.public"></span></label>
+        <label class="check"><input type="checkbox" id="boarding"><span data-i18n="ask.boarding"></span></label>
+      </div>
+    </form>
+    <div class="post" id="examples" aria-label="Exemples"></div>
+    <svg class="hills" viewBox="0 0 1440 260" preserveAspectRatio="none" aria-hidden="true">
+      <path fill="#F6D3CB" d="M0 120 210 40 380 110 560 22 770 118 930 60 1130 128 1290 52 1440 108V260H0Z"/>
+      <path fill="#E6A9AC" d="M0 178 160 118 330 172 520 96 700 176 890 122 1060 184 1250 112 1440 170V260H0Z"/>
+      <path fill="#4A1238" d="M0 226 190 190 400 228 640 184 860 230 1080 194 1270 232 1440 204V260H0Z"/>
+    </svg>
+  </section>
+
+  <p id="status" class="sr" role="status"></p>
+  <section id="results" class="results" hidden>
+    <div id="notice"></div>
+    <div id="wording"></div>
+    <div class="ways">
+      <div class="signs" id="jobs"></div>
+      <article class="path" id="path" tabindex="-1"></article>
+    </div>
+    <div id="courses" class="courses"></div>
+  </section>
+</main>
+
+<footer>
+  <p id="credit"></p>
+  <p data-i18n="foot.apprentice" data-html></p>
+  <p data-i18n="foot.advice" data-html></p>
+  <p>© 2026 Youssouf SAOULI</p>
+</footer>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

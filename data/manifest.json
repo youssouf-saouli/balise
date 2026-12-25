@@ -1,0 +1,62 @@
+{
+ "formations.json": {
+  "title": "Idéo-Formations initiales en France",
+  "page": "https://www.data.gouv.fr/datasets/ideo-formations-initiales-en-france",
+  "url": "https://data.onisep.fr/api/v1/downloads/5fa591127f501/5fa591127f501.json",
+  "updated": "2026-12-01",
+  "licence": "ODbL 1.0",
+  "producer": "Office national d'information sur les enseignements et les professions",
+  "bytes": 4756725,
+  "sha256": "35cee6d0949a63ee2540b2cd3987524bf213da1c9126f5ac78aba0eb53dab50c"
+ },
+ "fiches-formations.zip": {
+  "title": "Idéo-Fiches formations",
+  "page": "https://www.data.gouv.fr/datasets/ideo-fiches-formations",
+  "url": "https://data.onisep.fr/api/v1/downloads/5fe07a9ecc960/5fe07a9ecc960.zip",
+  "updated": "2026-12-01",
+  "licence": "ODbL 1.0",
+  "producer": "Office national d'information sur les enseignements et les professions",
+  "bytes": 1485448,
+  "sha256": "9fcba6d5d5e8941bd85b01ef9c1e28ab2b9efe4a09d129f1f9e8e6703513ca87"
+ },
+ "metiers.json": {
+  "title": "Idéo-Métiers Onisep",
+  "page": "https://www.data.gouv.fr/datasets/ideo-metiers-onisep",
+  "url": "https://data.onisep.fr/api/v1/downloads/5fa5949243f97/5fa5949243f97.json",
+  "updated": "2026-12-01",
+  "licence": "ODbL 1.0",
+  "producer": "Office national d'information sur les enseignements et les professions",
+  "bytes": 1058607,
+  "sha256": "feb6bf9a4254cd22a8d18e4cee1afd610b690153f6dfa4ea1033165410cdccb6"
+ },
+ "fiches-metiers.zip": {
+  "title": "Idéo-Fiches métiers",
+  "page": "https://www.data.gouv.fr/datasets/ideo-fiches-metiers",
+  "url": "https://data.onisep.fr/api/v1/downloads/5fe0808a2da6f/5fe0808a2da6f.zip",
+  "updated": "2026-12-01",
+  "licence": "ODbL 1.0",
+  "producer": "Office national d'information sur les enseignements et les professions",
+  "bytes": 2779311,
+  "sha256": "bea962170aca5e8e9dd24df73d570124346a52c410607dfa5e334a35bf36e2d0"
+ },
+ "actions-sup.csv": {
+  "title": "Idéo-Actions de formation initiale-Univers enseignement supérieur",
+  "page": "https://www.data.gouv.fr/datasets/ideo-actions-de-formation-initiale-univers-enseignement-superieur",
+  "url": "https://data.onisep.fr/api/v1/downloads/605344579a7d7/605344579a7d7.csv",
+  "updated": "2026-12-01",
+  "licence": "ODbL 1.0",
+  "producer": "Office national d'information sur les enseignements et les professions",
+  "bytes": 26173562,
+  "sha256": "428604c975b3a27575c8aaf9bf1fbc529522d1d0aeb39fd52580988e3bf527f0"
+ },
+ "actions-lycee.csv": {
+  "title": "Idéo-Actions de formation initiale-Univers lycée",
+  "page": "https://www.data.gouv.fr/datasets/ideo-actions-de-formation-initiale-univers-lycee",
+  "url": "https://data.onisep.fr/api/v1/downloads/605340ddc19a9/605340ddc19a9.csv",
+  "updated": "2026-12-01",
+  "licence": "ODbL 1.0",
+  "producer": "Office national d'information sur les enseignements et les professions",
+  "bytes": 34242111,
+  "sha256": "3a8a80a2117843857fcbf795a666b0e6d3674d6911439b5fbf01a22da869aba2"
+ }
+}
