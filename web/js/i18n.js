@@ -28,6 +28,6 @@ export async function setLang(next) {
 export function startLang() {
   document.querySelectorAll("[data-lang]").forEach(b => b.addEventListener("click", () => setLang(b.dataset.lang)));
   let saved;
-  try { saved = localStorage.getItem("lang"); } catch { /* private mode */ }
+  try { saved = new URLSearchParams(location.search).get("lang") || localStorage.getItem("lang"); } catch { /* private mode */ }
   return setLang(saved === "en" || saved === "fr" ? saved : (navigator.language || "fr").startsWith("fr") ? "fr" : "en");
 }
