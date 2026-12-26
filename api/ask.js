@@ -7,6 +7,7 @@ import { createHash, randomBytes } from "node:crypto";
 import path from "node:path";
 import { fold, neutral, scrub } from "../web/js/text.js";
 
+const SITE = "https://youssouf-saouli.github.io"; // the page on GitHub Pages may call this server
 const LIMIT = 5, DAY = 24 * 3600 * 1000;
 const salt = randomBytes(16), hits = new Map(); // salted hashes, in memory only, gone when the instance stops
 let data = null;
@@ -43,6 +44,11 @@ export function checked(answer, count) {
 export default async function handler(req, res) {
   const send = (code, body) => { res.statusCode = code; res.setHeader("Content-Type", "application/json"); res.setHeader("Cache-Control", "no-store"); res.end(JSON.stringify(body)); };
   const key = process.env.GROQ_API_KEY, model = process.env.GROQ_MODEL, ready = Boolean(key && model);
+  const origin = req.headers.origin;
+  if (origin === SITE) { res.setHeader("Access-Control-Allow-Origin", SITE); res.setHeader("Access-Control-Allow-Headers", "Content-Type"); }
+  res.setHeader("Vary", "Origin");
+  if (req.method === "OPTIONS") return send(204, {});
+  if (origin && origin !== SITE && new URL(origin).host !== req.headers.host) return send(403, { mode: "plain", reason: "origin" });
   if (req.method === "GET") return send(200, { ai: ready });
   if (req.method !== "POST") return send(405, { mode: "plain", reason: "method" });
   if (!ready) return send(200, { mode: "plain", reason: "off" });
@@ -66,9 +72,9 @@ ${sources.join("\n")}`;
   try {
     const reply = await fetch("https://api.groq.com/openai/v1/chat/completions", {
       method: "POST", signal: control.signal, headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
-      body: JSON.stringify({ model, temperature: 0.2, max_tokens: 700, messages: [{ role: "system", content: system }, { role: "user", content: question || "(interests picked from a list)" }] }),
+      body: JSON.stringify({ model, temperature: 0.2, max_tokens: 1200, ...(model.startsWith("openai/gpt-oss") && { reasoning_effort: "low" }), messages: [{ role: "system", content: system }, { role: "user", content: question || "(interests picked from a list)" }] }),
     });
-    if (!reply.ok) return send(200, { mode: "plain", reason: reply.status === 429 ? "limit" : "upstream" });
+    if (!reply.ok) return send(200, { mode: "plain", reason: reply.status === 429 ? "limit" : "upstream", status: reply.status });
     const answer = checked((await reply.json()).choices?.[0]?.message?.content || "", sources.length);
     return send(200, answer ? { mode: "live", answer } : { mode: "plain", reason: "unsourced" });
   } catch {
