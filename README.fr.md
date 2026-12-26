@@ -45,7 +45,7 @@ Les séries sont petites et aucun professionnel de l'orientation n'a relu les é
 
 ## Vie privée et équité
 
-- La question reste dans le navigateur : ni envoyée, ni gardée, ni visible dans l'adresse. Pas de compte, pas de cookie, pas de statistiques de visite.
+- La recherche se fait dans le navigateur : la question n'est ni envoyée, ni gardée, ni visible dans l'adresse. Seul le bouton IA, facultatif, l'envoie à Groq, et la page le dit. Pas de compte, pas de cookie, pas de statistiques de visite.
 - La page demande de ne pas écrire de nom ni de coordonnées, et bloque la recherche quand elle en repère.
 - Les mots sur le genre ou l'origine sont ignorés. Des tests automatiques vérifient qu'ils ne changent pas les résultats.
 
@@ -81,7 +81,7 @@ Comparer les méthodes : `pip install -r eval/requirements.txt`, puis `node eval
 
 Chaque envoi lance les tests, puis publie `web/` avec GitHub Pages (`.github/workflows/pages.yml`). Dans votre copie, choisir une fois **Settings > Pages > Source : GitHub Actions**.
 
-**Résumé par IA, facultatif, sur Vercel seulement.** Y importer le dépôt sans commande de build et renseigner `GROQ_API_KEY` et `GROQ_MODEL` dans les variables d'environnement de Vercel. Un bouton apparaît alors. Les faits viennent des fiches publiées, les lignes sans numéro de source valable sont supprimées et chaque visiteur a environ 5 essais par jour (comptés en mémoire, donc approximatifs). Il n'a été testé qu'avec des réponses simulées.
+**Résumé par IA, facultatif.** GitHub Pages ne peut pas faire tourner de serveur : la page appelle donc `api/ask.js` sur Vercel. Pour votre propre copie, y importer le dépôt sans commande de build et renseigner `GROQ_API_KEY` et `GROQ_MODEL` dans les variables d'environnement de Vercel. Un bouton apparaît alors. Les faits viennent des fiches publiées, les lignes sans numéro de source valable sont supprimées et chaque visiteur a environ 5 essais par jour (comptés en mémoire, donc approximatifs).
 
 ## Licence
 

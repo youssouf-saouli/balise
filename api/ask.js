@@ -35,7 +35,7 @@ export function facts(jobIds, courseIds) {
 
 // Keeps only the lines that cite a source that exists. Returns "" when nothing is left.
 export function checked(answer, count) {
-  return answer.split("\n").map(l => l.trim()).filter(line => {
+  return answer.replaceAll("**", "").split("\n").map(l => l.trim()).filter(line => {
     const cited = [...line.matchAll(/\[(\d+)\]/g)].map(m => +m[1]);
     return cited.length && cited.every(n => n >= 1 && n <= count) && !/https?:|www\./i.test(line);
   }).join("\n");

@@ -196,11 +196,13 @@ function drawWording() {
   })))), el("p", { class: "note" }, t("ai.check")));
   $("wording").replaceChildren(box);
 }
+// GitHub Pages cannot run a server: there, the wording comes from the same code on Vercel.
+const AI = location.hostname.endsWith("github.io") ? "https://balise-ai.vercel.app/api/ask" : "api/ask";
 async function askAi() {
   const list = sources(), view = state.view, ids = kind => list.filter(s => s.kind === kind).map(s => s.id);
   state.wording = { wait: true }; drawWording();
   let result = { reason: "error" };
-  try { result = await (await fetch("api/ask", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ question: view.answers.text, lang: lang(), jobs: ids("jobs"), courses: ids("courses") }) })).json(); } catch { /* keeps the plain results */ }
+  try { result = await (await fetch(AI, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ question: view.answers.text, lang: lang(), jobs: ids("jobs"), courses: ids("courses") }) })).json(); } catch { /* keeps the plain results */ }
   if (state.view !== view) return;
   state.wording = { ...result, sources: list }; drawWording();
 }
@@ -215,4 +217,4 @@ $("level").addEventListener("change", drawForm);
 state.meta = await read("meta");
 onLang(() => { drawForm(); drawExamples(); if (state.view) submit(false); });
 await startLang();
-if (!location.hostname.endsWith("github.io")) fetch("api/ask").then(r => r.ok ? r.json() : null).then(r => { if (r?.ai) { state.ai = true; if (state.view) drawWording(); } }).catch(() => {});
+fetch(AI).then(r => r.ok ? r.json() : null).then(r => { if (r?.ai) { state.ai = true; if (state.view) drawWording(); } }).catch(() => {});

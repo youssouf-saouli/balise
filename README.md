@@ -45,7 +45,7 @@ The sets are small, and no guidance counsellor reviewed the labels. BM25F was ke
 
 ## Privacy and fairness
 
-- The question stays in the browser: not sent, not stored, not in the address. No account, no cookie, no visit statistics.
+- The search runs in the browser: the question is not sent, not stored, not in the address. Only the optional AI button sends it, to Groq, and the page says so. No account, no cookie, no visit statistics.
 - The page asks students not to type names or contact details, and stops the search when it spots some.
 - Words about gender or origin are ignored. Automated tests check that they do not change the results.
 
@@ -81,7 +81,7 @@ Compare the methods: `pip install -r eval/requirements.txt`, then `node eval/run
 
 Every push runs the tests, then publishes `web/` with GitHub Pages (`.github/workflows/pages.yml`). In your copy, choose **Settings > Pages > Source: GitHub Actions** once.
 
-**Optional AI summary, on Vercel only.** Import the repository there with no build command, and set `GROQ_API_KEY` and `GROQ_MODEL` in Vercel's environment variables. A button then appears. Facts come from the published sheets, lines without a valid source number are removed, and each visitor gets about 5 tries a day (counted in memory, so approximate). It has only been tested with simulated answers.
+**Optional AI summary.** GitHub Pages cannot run a server, so the page calls `api/ask.js` on Vercel. For your own copy, import the repository there with no build command, and set `GROQ_API_KEY` and `GROQ_MODEL` in Vercel's environment variables. A button then appears. Facts come from the published sheets, lines without a valid source number are removed, and each visitor gets about 5 tries a day (counted in memory, so approximate).
 
 ## Licence
 
